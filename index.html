@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buku Tamu</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:20px;
+    }
+
+    .container{
+      width:100%;
+      max-width:900px;
+      background:#fff;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 10px 30px rgba(0,0,0,0.2);
+      display:grid;
+      grid-template-columns:1fr 1fr;
+    }
+
+    .left{
+      background: linear-gradient(135deg, #6366f1, #8b5cf6);
+      color:white;
+      padding:50px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .left h1{
+      font-size:42px;
+      margin-bottom:15px;
+    }
+
+    .left p{
+      line-height:1.7;
+      opacity:0.9;
+    }
+
+    .right{
+      padding:40px;
+    }
+
+    .form-title{
+      font-size:28px;
+      margin-bottom:25px;
+      color:#333;
+    }
+
+    .input-group{
+      margin-bottom:20px;
+    }
+
+    .input-group label{
+      display:block;
+      margin-bottom:8px;
+      color:#555;
+      font-weight:bold;
+    }
+
+    .input-group input,
+    .input-group textarea{
+      width:100%;
+      padding:14px;
+      border:1px solid #ddd;
+      border-radius:10px;
+      outline:none;
+      transition:0.3s;
+      font-size:15px;
+    }
+
+    .input-group input:focus,
+    .input-group textarea:focus{
+      border-color:#7c3aed;
+      box-shadow:0 0 0 4px rgba(124,58,237,0.15);
+    }
+
+    textarea{
+      resize:none;
+      height:120px;
+    }
+
+    .btn{
+      width:100%;
+      padding:15px;
+      border:none;
+      background: linear-gradient(135deg, #4f46e5, #7c3aed);
+      color:white;
+      border-radius:10px;
+      font-size:16px;
+      cursor:pointer;
+      transition:0.3s;
+      font-weight:bold;
+    }
+
+    .btn:hover{
+      transform:translateY(-2px);
+      opacity:0.95;
+    }
+
+    .footer{
+      margin-top:20px;
+      text-align:center;
+      color:#888;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+      .container{
+        grid-template-columns:1fr;
+      }
+
+      .left{
+        text-align:center;
+        padding:35px;
+      }
+
+      .left h1{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="left">
+      <h1>Buku Tamu</h1>
+      <p>
+        Selamat datang di halaman buku tamu. 
+        Silakan isi data dan pesan Anda pada formulir di samping.
+      </p>
+    </div>
+
+    <div class="right">
+      <h2 class="form-title">Isi Buku Tamu</h2>
+
+      <form>
+        
+        <div class="input-group">
+          <label>Nama Lengkap</label>
+          <input type="text" placeholder="Masukkan nama..." required>
+        </div>
+
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" placeholder="Masukkan email..." required>
+        </div>
+
+        <div class="input-group">
+          <label>Pesan</label>
+          <textarea placeholder="Tulis pesan Anda..."></textarea>
+        </div>
+
+        <button type="submit" class="btn">
+          Kirim Pesan
+        </button>
+
+      </form>
+
+      <div class="footer">
+        © 2026 Buku Tamu Modern
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
